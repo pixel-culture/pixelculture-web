@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/buddies/lipi", "destination": "https://lipi-web.vercel.app/" },
+    { "source": "/buddies/lipi/:path*", "destination": "https://lipi-web.vercel.app/:path*" },
+    { "source": "/assets/:path*", "destination": "https://lipi-web.vercel.app/assets/:path*" }
+  ]
+}
