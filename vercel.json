@@ -1,5 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/buddies/lipi/", "destination": "/buddies/lipi", "permanent": true },
+    { "source": "/buddies/", "destination": "/buddies", "permanent": true },
+    { "source": "/agentic-skills/", "destination": "/agentic-skills", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/buddies/lipi", "destination": "https://lipi-web.vercel.app/" },
     { "source": "/buddies/lipi/:path*", "destination": "https://lipi-web.vercel.app/:path*" },
