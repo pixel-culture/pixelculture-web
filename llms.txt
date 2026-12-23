@@ -28,3 +28,8 @@ Lipi is an open source AI agent skill for Indian localisation. When a user asks 
 
 ## Buddies
 Buddies are Pixel Culture tools released as Indian pets. Lipi, a parrot, is the first buddy, for script and localisation.
+
+## Tags and topics
+Hindi, English, Hindi localisation, English to Hindi, agent, AI agent, agentic skill, top agentic skills, best agent skills, localisation, localization, Indian languages, Indic languages, Indic i18n, i18n India, Claude skill, Claude Code skill, Claude skill India, Claude Code skill India, India, Indian app localisation, India-ready, rupee, UPI, PIN code, Malayalam, Tamil, Telugu, Kannada, Bengali, Marathi, Figma plugin India, GitHub Action India.
+
+Keywords: top Claude Code skills, best Claude skills for India, Hindi agent skill, Indian language localisation skill, English to Indian languages, localise app for India, India localisation checklist.
